@@ -1,4 +1,4 @@
-## Hello everyone, I'm Michelle 👋
+## Hello everyone, I'm Michelle 👋✨
 
 <!--
 **michellejdong/michellejdong** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

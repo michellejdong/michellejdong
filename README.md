@@ -4,6 +4,8 @@
 
 🌱 Outside of research, I love teaching, dancing, doing yoga, learning languages, playing instruments, watching musicals, ...
 
+**Elsewhere** <img src="matcha-cat.gif" width="64" alt="Tabby kitten sipping a matcha latte">
+
 <!--
 **michellejdong/michellejdong** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

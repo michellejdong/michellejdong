@@ -1,4 +1,4 @@
-## Hello everyone, I'm Michelle 👋✨
+## Hello everyone, I'm Michelle ✨
 
 🔭 I'm interested in Topological Quantum Field Theory, String Theory, Knot Theory, Geometric Representation Theory, Categorical Symmetries, Deep Learning, Interpretability, and AI Safety.
 

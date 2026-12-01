@@ -2,9 +2,7 @@
 
 🔭 I'm interested in Topological Quantum Field Theory, String Theory, Knot Theory, Geometric Representation Theory, Categorical Symmetries, Deep Learning, Interpretability, and AI Safety.
 
-🌱 Outside of research, I love teaching, dancing, doing yoga, learning languages, playing instruments, watching musicals, ...
-
-**Elsewhere** <img src="matcha-cat.gif" width="64" alt="Tabby kitten sipping a matcha latte">
+🌱 Outside of research, I love teaching, dancing, doing yoga, learning languages, playing instruments, watching musicals, ... <img src="matcha-cat.gif" width="64" alt="Tabby kitten sipping a matcha latte">
 
 <!--
 **michellejdong/michellejdong** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

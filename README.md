@@ -1,5 +1,7 @@
 ## Hello everyone, I'm Michelle 👋✨
 
+I'm interested in Topological Quantum Field Theory, String Theory, Knot Theory, Geometric Representation Theory, Categorical Symmetries, Deep Learning, Interpretability, and AI Safety.
+
 <!--
 **michellejdong/michellejdong** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

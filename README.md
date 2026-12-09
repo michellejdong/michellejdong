@@ -52,6 +52,7 @@ Here are some ideas to get you started:
 
 - **Inky** — A 3D octopus companion for focus, breaks, and daily routines. [Floating](https://github.com/michellejdong/inky-bot) · [Windowed](https://github.com/michellejdong/inky-desktop-bot-with-background)
 - **Coco** — A floating macOS cat for meeting and deadline reminders. [Repo](https://github.com/michellejdong/codex-bot-coco)
+- **Research Relay** — Organizes research tasks, AI conversations, papers, and meeting notes. [Site](https://research-relay-workspace.crafty-boot-5238.chatgpt.site) · [Repo](https://github.com/michellejdong/research-relay)
 - **OneInbox** — Email, chat, AI transcripts, and a reading list in one workspace. [Repo](https://github.com/michellejdong/oneinbox)
 
 ### Website

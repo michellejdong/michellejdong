@@ -25,28 +25,28 @@ Here are some ideas to get you started:
 
 ### AI research and interpretability
 
-- **Mean-field learning** — Experiments on grokking and emergent misalignment. [Research](https://github.com/michellejdong/from-mean-field-neural-networks-to-LLMs) · [Tutorial](https://github.com/michellejdong/grokking-in-mean-field-tutorial-dec-2026)
+- **Mean-field learning** — Experiments on grokking and emergent misalignment. [Site](https://michellejdong.github.io/grokking-mean-field-tutorial/) · [Research](https://github.com/michellejdong/from-mean-field-neural-networks-to-LLMs) · [Tutorial](https://github.com/michellejdong/grokking-in-mean-field-tutorial-dec-2026)
 - **LLM feature manifolds** — Calendar geometry in GPT-2 and activation steering in Mistral. [Repo](https://github.com/michellejdong/llm-feature-manifolds)
 - **Manifold steering** — Seven ways to steer model activations along curved feature spaces. [Repo](https://github.com/michellejdong/manifold-steering-example-november)
 
 ### Interactive AI tutorials
 
-- **Grokking in Mean-Field Theory** — Interactive slides and phase diagrams on delayed generalization. [Repo](https://github.com/michellejdong/grokking-in-mean-field-tutorial-dec-2026)
+- **Grokking in Mean-Field Theory** — Interactive slides and phase diagrams on delayed generalization. [Site](https://michellejdong.github.io/grokking-mean-field-tutorial/) · [Repo](https://github.com/michellejdong/grokking-in-mean-field-tutorial-dec-2026)
 - **Grokking** — Delayed generalization through clock arithmetic and replayable training runs. [Repo](https://github.com/michellejdong/short-grokking-tutorial-dec-2026)
-- **Sparse autoencoders** — Interactive examples of reconstruction and feature steering. [Repo](https://github.com/michellejdong/sparse-autoencoder-tutorial-dec-2026)
+- **Sparse autoencoders** — Interactive examples of reconstruction and feature steering. [Site](https://michellejdong.github.io/sparse-autoencoder-tutorial-dec-2026/) · [Repo](https://github.com/michellejdong/sparse-autoencoder-tutorial-dec-2026)
 - **Emergent alignment** — How narrow fine-tuning changes behavior across tasks. [Repo](https://github.com/michellejdong/emergent-alignment-tutorial-dec-2026)
 
 ### Mathematics, physics, and astronomy
 
-- **Vector fields on graphs** — Discrete derivatives and a product rule in Mathematica. [Repo](https://github.com/michellejdong/vector-fields-on-graphs)
+- **Vector fields on graphs** — Discrete derivatives and a product rule in Mathematica. [Wolfram Cloud](https://www.wolframcloud.com/obj/23df3f34-3f9c-4340-bbc3-683d01649ec1) · [Repo](https://github.com/michellejdong/vector-fields-on-graphs)
 - **Asteroid 2003 GE42** — A team project determining an asteroid’s orbit from telescope observations. [Repo](https://github.com/michellejdong/ssp2020-2003-GE42)
-- **Open string worldsheet** — A scroll-driven visualization of a moving string and its worldsheet. [Repo](https://github.com/michellejdong/scrolling-open-worldsheet)
+- **Open string worldsheet** — A scroll-driven visualization of a moving string and its worldsheet. [Site](https://michellejdong.github.io/scrolling-open-worldsheet/) · [Repo](https://github.com/michellejdong/scrolling-open-worldsheet)
 
 ### Learning and Well-Being
 
-- **À voix haute** — Speaking-focused French practice from A1 to C2. [Repo](https://github.com/michellejdong/a-voix-haute-french-study-website)
+- **À voix haute** — Speaking-focused French practice from A1 to C2. [Site](https://michellejdong.github.io/a-voix-haute/) · [Repo](https://github.com/michellejdong/a-voix-haute-french-study-website)
 - **Peaceful & Empowered** — An island game for journaling, yoga, and rest. [Repo](https://github.com/michellejdong/peaceful-and-empowered)
-- **Agora** — An open-world study game for Greek philosophy. [Repo](https://github.com/michellejdong/agora)
+- **Agora** — An open-world study game for Greek philosophy. [Site](https://michellejdong.github.io/agora/) · [Repo](https://github.com/michellejdong/agora)
 
 ### Apps and Desktop Companions
 

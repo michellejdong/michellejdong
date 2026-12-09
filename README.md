@@ -41,13 +41,13 @@ Here are some ideas to get you started:
 - **Asteroid 2003 GE42** — A team project determining an asteroid’s orbit from telescope observations. [Repo](https://github.com/michellejdong/ssp2020-2003-GE42)
 - **Open string worldsheet** — A scroll-driven visualization of a moving string and its worldsheet. [Repo](https://github.com/michellejdong/scrolling-open-worldsheet)
 
-### Learning and well-being
+### Learning and Well-Being
 
 - **Agora** — An open-world study game for Greek philosophy. [Repo](https://github.com/michellejdong/agora)
 - **À voix haute** — Speaking-focused French practice from A1 to C2. [Repo](https://github.com/michellejdong/a-voix-haute-french-study-website)
 - **Peaceful & Empowered** — An island game for journaling, yoga, and rest. [Repo](https://github.com/michellejdong/peaceful-and-empowered)
 
-### Apps and desktop companions
+### Apps and Desktop Companions
 
 - **OneInbox** — Email, chat, AI transcripts, and a reading list in one workspace. [Repo](https://github.com/michellejdong/oneinbox)
 - **Coco** — A floating macOS cat for meeting and deadline reminders. [Repo](https://github.com/michellejdong/codex-bot-coco)

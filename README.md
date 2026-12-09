@@ -43,9 +43,9 @@ Here are some ideas to get you started:
 
 ### Learning and Well-Being
 
-- **Agora** — An open-world study game for Greek philosophy. [Repo](https://github.com/michellejdong/agora)
 - **À voix haute** — Speaking-focused French practice from A1 to C2. [Repo](https://github.com/michellejdong/a-voix-haute-french-study-website)
 - **Peaceful & Empowered** — An island game for journaling, yoga, and rest. [Repo](https://github.com/michellejdong/peaceful-and-empowered)
+- **Agora** — An open-world study game for Greek philosophy. [Repo](https://github.com/michellejdong/agora)
 
 ### Apps and Desktop Companions
 

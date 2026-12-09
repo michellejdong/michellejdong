@@ -31,6 +31,7 @@ Here are some ideas to get you started:
 
 ### Interactive AI tutorials
 
+- **Grokking in Mean-Field Theory** — Interactive slides and phase diagrams on delayed generalization. [Repo](https://github.com/michellejdong/grokking-in-mean-field-tutorial-dec-2026)
 - **Grokking** — Delayed generalization through clock arithmetic and replayable training runs. [Repo](https://github.com/michellejdong/short-grokking-tutorial-dec-2026)
 - **Sparse autoencoders** — Interactive examples of reconstruction and feature steering. [Repo](https://github.com/michellejdong/sparse-autoencoder-tutorial-dec-2026)
 - **Emergent alignment** — How narrow fine-tuning changes behavior across tasks. [Repo](https://github.com/michellejdong/emergent-alignment-tutorial-dec-2026)

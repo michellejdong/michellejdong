@@ -37,9 +37,9 @@ Here are some ideas to get you started:
 
 ### Mathematics, physics, and astronomy
 
-- **Open string worldsheet** — A scroll-driven visualization of a moving string and its worldsheet. [Repo](https://github.com/michellejdong/scrolling-open-worldsheet)
 - **Vector fields on graphs** — Discrete derivatives and a product rule in Mathematica. [Repo](https://github.com/michellejdong/vector-fields-on-graphs)
 - **Asteroid 2003 GE42** — A team project determining an asteroid’s orbit from telescope observations. [Repo](https://github.com/michellejdong/ssp2020-2003-GE42)
+- **Open string worldsheet** — A scroll-driven visualization of a moving string and its worldsheet. [Repo](https://github.com/michellejdong/scrolling-open-worldsheet)
 
 ### Learning and well-being
 

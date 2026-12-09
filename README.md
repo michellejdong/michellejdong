@@ -20,3 +20,39 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+## Projects
+
+### AI research and interpretability
+
+- **Mean-field learning** — Experiments on grokking and emergent misalignment. [Research](https://github.com/michellejdong/from-mean-field-neural-networks-to-LLMs) · [Tutorial](https://github.com/michellejdong/grokking-in-mean-field-tutorial-dec-2026)
+- **LLM feature manifolds** — Calendar geometry in GPT-2 and activation steering in Mistral. [Repo](https://github.com/michellejdong/llm-feature-manifolds)
+- **Manifold steering** — Seven ways to steer model activations along curved feature spaces. [Repo](https://github.com/michellejdong/manifold-steering-example-november)
+
+### Interactive AI tutorials
+
+- **Grokking** — Delayed generalization through clock arithmetic and replayable training runs. [Repo](https://github.com/michellejdong/short-grokking-tutorial-dec-2026)
+- **Sparse autoencoders** — Interactive examples of reconstruction and feature steering. [Repo](https://github.com/michellejdong/sparse-autoencoder-tutorial-dec-2026)
+- **Emergent alignment** — How narrow fine-tuning changes behavior across tasks. [Repo](https://github.com/michellejdong/emergent-alignment-tutorial-dec-2026)
+
+### Mathematics, physics, and astronomy
+
+- **Open string worldsheet** — A scroll-driven visualization of a moving string and its worldsheet. [Repo](https://github.com/michellejdong/scrolling-open-worldsheet)
+- **Vector fields on graphs** — Discrete derivatives and a product rule in Mathematica. [Repo](https://github.com/michellejdong/vector-fields-on-graphs)
+- **Asteroid 2003 GE42** — A team project determining an asteroid’s orbit from telescope observations. [Repo](https://github.com/michellejdong/ssp2020-2003-GE42)
+
+### Learning and well-being
+
+- **Agora** — An open-world study game for Greek philosophy. [Repo](https://github.com/michellejdong/agora)
+- **À voix haute** — Speaking-focused French practice from A1 to C2. [Repo](https://github.com/michellejdong/a-voix-haute-french-study-website)
+- **Peaceful & Empowered** — An island game for journaling, yoga, and rest. [Repo](https://github.com/michellejdong/peaceful-and-empowered)
+
+### Apps and desktop companions
+
+- **OneInbox** — Email, chat, AI transcripts, and a reading list in one workspace. [Repo](https://github.com/michellejdong/oneinbox)
+- **Coco** — A floating macOS cat for meeting and deadline reminders. [Repo](https://github.com/michellejdong/codex-bot-coco)
+- **Inky** — A 3D octopus companion for focus, breaks, and daily routines. [Floating](https://github.com/michellejdong/inky-bot) · [Windowed](https://github.com/michellejdong/inky-desktop-bot-with-background)
+
+### Website
+
+- **Personal website** — Research, teaching, and interactive tutorials. [Site](https://michellejdong.github.io/) · [Repo](https://github.com/michellejdong/michellejdong.github.io)

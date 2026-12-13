@@ -45,6 +45,7 @@ Here are some ideas to get you started:
 ### Learning and Well-Being
 
 - **À voix haute** — Speaking-focused French practice from A1 to C2. [Site](https://michellejdong.github.io/a-voix-haute/) · [Repo](https://github.com/michellejdong/a-voix-haute-french-study-website)
+- **Machine Learning for Science** — An interactive field guide with 20 units, simulations, and Python exercises. [Site](https://michellejdong.github.io/machine-learning-for-science/) · [Repo](https://github.com/michellejdong/machine-learning-for-science)
 - **Peaceful & Empowered** — An island game for journaling, yoga, and rest. [Repo](https://github.com/michellejdong/peaceful-and-empowered)
 - **Agora** — An open-world study game for Greek philosophy. [Site](https://michellejdong.github.io/agora/) · [Repo](https://github.com/michellejdong/agora)
 

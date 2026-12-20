@@ -41,6 +41,7 @@ Here are some ideas to get you started:
 - **Vector fields on graphs** — Discrete derivatives and a product rule in Mathematica. [Wolfram Cloud](https://www.wolframcloud.com/obj/23df3f34-3f9c-4340-bbc3-683d01649ec1) · [Repo](https://github.com/michellejdong/vector-fields-on-graphs)
 - **Asteroid 2003 GE42** — A team project determining an asteroid’s orbit from telescope observations. [Repo](https://github.com/michellejdong/ssp2020-2003-GE42)
 - **Dualities and Correspondences** — Explore an interactive map of string and field theories, then trace each connection to its sources in Literature in Orbit. [Site](https://michellejdong.github.io/dualities/) · [Repo](https://github.com/michellejdong/dualities)
+- **Homological Algebra** — An interactive course on categories, sheaves, derived functors, derived categories, and mirror symmetry, with visual labs and worked examples. [Site](https://michellejdong.github.io/homological-algebra/) · [Repo](https://github.com/michellejdong/homological-algebra)
 - **Open string worldsheet** — A scroll-driven visualization of a moving string and its worldsheet. [Site](https://michellejdong.github.io/scrolling-open-worldsheet/) · [Repo](https://github.com/michellejdong/scrolling-open-worldsheet)
 
 ### Learning and Well-Being
